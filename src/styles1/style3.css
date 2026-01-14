@@ -1,0 +1,201 @@
+#std {
+    font-family: Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width: 94%;
+    margin-left: 50px;
+    margin-right: 50px;
+  }
+  
+  #std td, #std th {
+    border: 1px solid #ddd;
+    padding: 8px;
+  }
+  
+  #std tr:nth-child(even){background-color: #f2f2f2;}
+  
+  #std tr:hover {background-color: #ddd;}
+  
+  #std th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: rgb(22, 18, 67);
+    color: white;
+  }
+
+  
+
+h2 {
+    color: rgb(209, 197, 197);
+}
+
+h1 {
+    margin-left: 50px;
+}
+
+.logo {
+    width: 300px;
+    height: 80px;
+	
+}
+
+.nav{
+	background-color: rgb(22, 18, 67);
+}
+
+hr#abchr {
+    border: 10px solid blue;
+}
+
+/* Navigation Menu Styles */
+ul.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 8px;
+    overflow: hidden;
+    background-color: black;
+}
+
+li.menu {
+    float: left;
+}
+
+li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+a.new {
+    display: block;
+    color: green;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+a.edit {
+    display: block;
+    color: blue;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+a.delete {
+    display: block;
+    color: red;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+/* Form Styles */
+input[type=text], select, textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+label {
+    padding: 12px 12px 12px 0;
+    display: inline-block;
+    font-size: 16px;
+}
+
+input[type=submit] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    float: right;
+    font-size: 16px;
+}
+
+input[type=submit]:hover {
+    background-color: #45a049;
+}
+
+.container {
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin-top: 20px;
+	opacity: 0.9;
+}
+
+.col-25 {
+    float: left;
+    width: 25%;
+    margin-top: 6px;
+}
+
+.col-75 {
+    float: left;
+    width: 75%;
+    margin-top: 6px;
+}
+
+/* Clear floats after the columns */
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* Responsive layout for smaller screens */
+@media screen and (max-width: 600px) {
+    .col-25, .col-75, input[type=submit] {
+        width: 100%;
+        margin-top: 0;
+    }
+}
+.box{
+	padding-top: 60px;
+	padding-left: 300px;
+	padding-right: 300px;
+	background-image: url('../image1/b1.jpg');
+	background-size: cover;
+	height: 580px;
+}
+
+
+
+
+/* Styling for Edit and Delete Icons */
+a i {
+    font-size: 18px; /* Adjust the icon size */
+    color: #000; /* Default color for the icons */
+    margin-right: 10px; /* Space between icons */
+    text-decoration: none; /* Remove underline */
+    transition: color 0.3s ease; /* Smooth color change on hover */
+}
+
+/* Hover effect for Edit icon */
+a i.fa-edit:hover {
+    color: #28a745; /* Green color on hover for edit */
+}
+
+/* Hover effect for Delete icon */
+a i.fa-trash:hover {
+    color: #dc3545; /* Red color on hover for delete */
+}
+
+/* Optional: Space for the icons to line up with the text */
+a i {
+    vertical-align: middle;
+}
+
+/* Align icons to look more button-like */
+a i {
+    padding: 5px;
+    border-radius: 4px;
+}
